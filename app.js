@@ -123,8 +123,7 @@ io.sockets.on('connection', function(socket) {
   // SOCKET CODE IN HERE Stuff that runs whenever
   // a client connects to the server
   console.log('socket connection');
-  socket.id = Math.random();
-  var socketNum = Math.floor(socket.id * 100);
+  var socketNum = Math.floor(Math.random() * 100);
   SOCKET_LIST[socket.id] = socket;
   PLAYER_LIST[socket.id] = Player(socket.id, socketNum, "blue");
 
